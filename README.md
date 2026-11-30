@@ -1,6 +1,6 @@
 Hello there 👋🏽,
 
-* 💻 I work as an Independent Developer, mostly with PHP and other techs
+💻 I work as an Independent Developer, mostly with PHP and other techs
 
 My name is Astero-H.
 As a web application developer, I specialize in the PHP language and its ecosystem, and provide efficient and scalable PHP-based solutions for modern dynamic web applications.
